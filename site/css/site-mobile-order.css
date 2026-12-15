@@ -1,0 +1,25 @@
+/* Generated from the desktop layout: top-to-bottom reading order on phones. */
+#comp-kmeumq44,#comp-l479ejg7,#comp-luclfvvh{order:1}
+#comp-kmercoo4,#comp-l478wrxy,#comp-luclfvvj1{order:2}
+#comp-l4444jj1,#comp-luclfvvk4{order:3}
+#comp-luclfvvl5{order:4}
+#comp-luclfvvm6{order:5}
+#comp-luclfvvn1{order:6}
+#comp-luclfvvr8{order:7}
+#comp-mtwmjbzq{order:8}
+#comp-mhyuhhbe{order:9}
+#comp-luclfvvv10{order:10}
+#comp-m6947auj{order:11}
+#comp-luclfvvx2{order:12}
+#comp-luclfvvx9{order:13}
+#comp-luclfvvz3{order:14}
+#comp-luclfvvz10{order:15}
+#comp-m695nwbw{order:16}
+#comp-m695l3ej{order:17}
+#comp-luclfvw09{order:18}
+#comp-m6gr6gla{order:19}
+#comp-luclfvw018{order:20}
+#comp-m6dqijo8{order:21}
+/* Photos that sit in a row on desktop: pairs on phones. */
+#PAGES_CONTAINER [data-testid="mesh-container-content"] > #comp-kmeqsc0p,#PAGES_CONTAINER [data-testid="mesh-container-content"] > #comp-kmeqvl4i{flex:0 0 50%;width:50%!important;padding:2px}
+#PAGES_CONTAINER [data-testid="mesh-container-content"] > #comp-kmeqsc0p img,#PAGES_CONTAINER [data-testid="mesh-container-content"] > #comp-kmeqvl4i img{aspect-ratio:4/5}

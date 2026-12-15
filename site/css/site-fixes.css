@@ -39,3 +39,10 @@
 
 /* Centre the labels vertically in the menu bar. */
 .wixui-dropdown-menu__item > a p { line-height: 44px !important; }
+
+/* The phone menu button only shows in the phone layout (site-mobile.css). */
+.phone-menu-button { display: none; }
+
+/* Content Wix kept hidden until its scripts ran: room options with prices, and a photo gallery. */
+#PAGES_CONTAINER fluid-columns-repeater { visibility: visible !important; }
+#PAGES_CONTAINER .pro-gallery .gallery-item-container { opacity: 1 !important; }
