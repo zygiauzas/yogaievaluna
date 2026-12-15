@@ -47,6 +47,8 @@
 #PAGES_CONTAINER fluid-columns-repeater { visibility: visible !important; }
 #PAGES_CONTAINER .pro-gallery .gallery-item-container { opacity: 1 !important; }
 
-/* WORKSHOPS IS HIDDEN. To bring it back: delete the rule below, and delete the
-   <meta name="robots" content="noindex"/> line in site/workshops/index.html. */
+/* WORKSHOPS IS HIDDEN. To bring it back:
+   1. move the folder hidden-pages/workshops back to site/workshops
+   2. delete the <meta name="robots" content="noindex"/> line in its index.html
+   3. delete the rule below */
 #SITE_HEADER #icolmn0z3 { display: none !important; }
