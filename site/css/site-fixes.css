@@ -46,3 +46,7 @@
 /* Content Wix kept hidden until its scripts ran: room options with prices, and a photo gallery. */
 #PAGES_CONTAINER fluid-columns-repeater { visibility: visible !important; }
 #PAGES_CONTAINER .pro-gallery .gallery-item-container { opacity: 1 !important; }
+
+/* WORKSHOPS IS HIDDEN. To bring it back: delete the rule below, and delete the
+   <meta name="robots" content="noindex"/> line in site/workshops/index.html. */
+#SITE_HEADER #icolmn0z3 { display: none !important; }
