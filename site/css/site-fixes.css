@@ -1,0 +1,41 @@
+/* Header menu fixes: replaces what Wix's menu script used to do. */
+
+/* "More" is only needed when items don't fit; here they always do. */
+.wixui-dropdown-menu li[data-index="__more__"] { display: none !important; }
+
+.wixui-dropdown-menu,
+.wixui-dropdown-menu > nav,
+.wixui-dropdown-menu > nav > ul { overflow: visible !important; }
+
+.wixui-dropdown-menu__item { position: relative; }
+
+/* Submenus (Retreats, Blog): open on hover or keyboard focus. */
+.wixui-dropdown-menu__item > ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  min-width: 100%;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #000;
+  text-align: left;
+}
+.wixui-dropdown-menu__item:hover > ul,
+.wixui-dropdown-menu__item:focus-within > ul { display: block !important; }
+
+.wixui-dropdown-menu__item > ul a {
+  display: block;
+  padding: 8px 16px;
+  color: #000;
+  font: 600 15px/1.4 avenir-lt-w01_85-heavy1475544, "Avenir Next", Avenir, "Helvetica Neue", Arial, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.wixui-dropdown-menu__item > ul a:hover,
+.wixui-dropdown-menu__item > ul a:focus { background: #f2f2f2; }
+
+/* Centre the labels vertically in the menu bar. */
+.wixui-dropdown-menu__item > a p { line-height: 44px !important; }
